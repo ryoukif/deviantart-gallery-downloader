@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DeviantArt Gallery Downloader</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header class="brand">
+        <img src="../icons/icon.svg" width="42" height="42" alt="">
+        <div>
+          <h1>Gallery Downloader</h1>
+          <p>Offizielle Originaldateien</p>
+        </div>
+      </header>
+
+      <section class="target" aria-labelledby="target-heading">
+        <span class="target-icon" aria-hidden="true">↓</span>
+        <div>
+          <h2 id="target-heading">Aktuelle Ansicht</h2>
+          <p id="target-description">Galerie wird geprüft …</p>
+        </div>
+      </section>
+
+      <p id="auth-status" class="auth-status">Anmeldung wird geprüft …</p>
+      <button id="open-runner" type="button" disabled>
+        Downloadseite öffnen
+      </button>
+      <button id="open-options" class="secondary" type="button">
+        Einrichtung
+      </button>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <p class="destination">Downloads/DeviantArt</p>
+    </main>
+    <script src="../src/core.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

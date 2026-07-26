@@ -1,0 +1,173 @@
+:root {
+  color-scheme: light dark;
+  font: 14px/1.45 Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f3f7f5;
+  color: #15241f;
+  margin: 0;
+  min-width: 340px;
+}
+
+main {
+  padding: 18px;
+}
+
+.brand,
+.target {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+}
+
+.brand img {
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 16px;
+}
+
+h2 {
+  font-size: 14px;
+}
+
+.brand p,
+.target p,
+.destination {
+  color: #61736c;
+  font-size: 12px;
+}
+
+.target {
+  background: #fff;
+  border: 1px solid #d8e4df;
+  border-radius: 14px;
+  margin: 18px 0 10px;
+  padding: 14px;
+}
+
+.target-icon {
+  align-items: center;
+  background: #d9f5ea;
+  border-radius: 11px;
+  color: #08745e;
+  display: inline-flex;
+  font-size: 23px;
+  font-weight: 800;
+  height: 44px;
+  justify-content: center;
+  min-width: 44px;
+}
+
+.auth-status {
+  color: #4e655c;
+  font-size: 12px;
+  margin: 0 2px 12px;
+}
+
+button {
+  appearance: none;
+  background: #08745e;
+  border: 1px solid #08745e;
+  border-radius: 11px;
+  color: #fff;
+  cursor: pointer;
+  font: 700 14px/1 system-ui, sans-serif;
+  margin-top: 8px;
+  min-height: 42px;
+  padding: 0 16px;
+  width: 100%;
+}
+
+button:hover:not(:disabled) {
+  background: #075e4d;
+}
+
+button:focus-visible {
+  outline: 3px solid #73d9bd;
+  outline-offset: 2px;
+}
+
+button:disabled {
+  background: #91a29b;
+  border-color: #91a29b;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  background: transparent;
+  border-color: #8ba39a;
+  color: #21493d;
+}
+
+button.secondary:hover {
+  background: #e4efea;
+}
+
+.status {
+  min-height: 38px;
+  padding: 10px 2px 0;
+}
+
+.status[data-tone="error"] {
+  color: #a02a2a;
+}
+
+.destination {
+  border-top: 1px solid #d8e4df;
+  padding-top: 10px;
+  text-align: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #12221d;
+    color: #eff8f4;
+  }
+
+  .target {
+    background: #1c332b;
+    border-color: #36554a;
+  }
+
+  .brand p,
+  .target p,
+  .destination,
+  .auth-status {
+    color: #aac1b8;
+  }
+
+  .target-icon {
+    background: #214b3e;
+    color: #81e5c7;
+  }
+
+  button.secondary {
+    border-color: #6b8a7f;
+    color: #d9eee6;
+  }
+
+  button.secondary:hover {
+    background: #284139;
+  }
+
+  .destination {
+    border-color: #36554a;
+  }
+
+  .status[data-tone="error"] {
+    color: #ff9f9f;
+  }
+}

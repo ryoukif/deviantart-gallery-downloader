@@ -1,0 +1,53 @@
+{
+  "manifest_version": 3,
+  "name": "DeviantArt Gallery Downloader",
+  "description": "Downloads account-accessible original files from the current DeviantArt gallery and creates HTML and CSV reports.",
+  "version": "1.0.0",
+  "icons": {
+    "16": "icons/icon.svg",
+    "32": "icons/icon.svg",
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg",
+    "128": "icons/icon.svg"
+  },
+  "action": {
+    "default_title": "DeviantArt Gallery Downloader",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon.svg",
+      "32": "icons/icon.svg"
+    }
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "permissions": [
+    "downloads",
+    "identity",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.deviantart.com/*"
+  ],
+  "background": {
+    "scripts": [
+      "src/core.js",
+      "src/auth.js",
+      "src/api.js",
+      "src/database.js",
+      "src/background.js"
+    ]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{b4f14925-5bd4-4be9-9c63-2eb92410b5a6}",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

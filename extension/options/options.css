@@ -1,0 +1,192 @@
+:root {
+  color-scheme: light dark;
+  font: 15px/1.55 Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f3f7f5;
+  color: #15241f;
+  margin: 0;
+}
+
+main {
+  margin: 0 auto;
+  max-width: 780px;
+  padding: 38px 24px 60px;
+}
+
+header {
+  align-items: center;
+  display: flex;
+  gap: 18px;
+  margin-bottom: 26px;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(25px, 5vw, 38px);
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 18px;
+}
+
+.eyebrow {
+  color: #08745e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+section,
+aside {
+  background: #fff;
+  border: 1px solid #d8e4df;
+  border-radius: 15px;
+  margin-top: 14px;
+  padding: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 750;
+  margin-bottom: 6px;
+}
+
+input {
+  background: #fff;
+  border: 1px solid #9eb2aa;
+  border-radius: 9px;
+  color: #15241f;
+  font: inherit;
+  min-height: 43px;
+  padding: 8px 11px;
+  width: 100%;
+}
+
+input:focus {
+  border-color: #08745e;
+  outline: 3px solid #b9eadb;
+}
+
+input[readonly] {
+  background: #edf3f0;
+  color: #40544c;
+}
+
+.hint {
+  color: #61736c;
+  font-size: 13px;
+  margin: 6px 0 0;
+}
+
+button {
+  appearance: none;
+  background: #08745e;
+  border: 1px solid #08745e;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  font: 750 14px/1 system-ui, sans-serif;
+  margin-top: 12px;
+  min-height: 42px;
+  padding: 0 16px;
+}
+
+button:hover:not(:disabled) {
+  background: #075e4d;
+}
+
+button:disabled {
+  background: #91a29b;
+  border-color: #91a29b;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  background: transparent;
+  border-color: #859c93;
+  color: #21493d;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.status {
+  min-height: 26px;
+  padding: 14px 3px 0;
+}
+
+.status[data-tone="success"] {
+  color: #08745e;
+}
+
+.status[data-tone="error"] {
+  color: #a02a2a;
+}
+
+aside {
+  color: #53685f;
+  font-size: 13px;
+}
+
+a {
+  color: #08745e;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #12221d;
+    color: #edf8f4;
+  }
+
+  section,
+  aside {
+    background: #1c332b;
+    border-color: #36554a;
+  }
+
+  input {
+    background: #13261f;
+    border-color: #58766b;
+    color: #edf8f4;
+  }
+
+  input[readonly] {
+    background: #263d35;
+    color: #c3d9d1;
+  }
+
+  .hint,
+  aside {
+    color: #abc1b8;
+  }
+
+  button.secondary {
+    color: #d8eee6;
+  }
+
+  .status[data-tone="success"] {
+    color: #83e3c7;
+  }
+
+  .status[data-tone="error"] {
+    color: #ff9f9f;
+  }
+}

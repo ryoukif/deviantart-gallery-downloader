@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DeviantArt Galerie herunterladen</title>
+    <link rel="stylesheet" href="runner.css">
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <img src="../icons/icon.svg" width="70" height="70" alt="">
+        <div>
+          <p class="eyebrow">DeviantArt Gallery Downloader</p>
+          <h1 id="target-title">Galerie vorbereiten</h1>
+          <a id="target-link" href="#" target="_blank" rel="noreferrer"></a>
+        </div>
+      </header>
+
+      <section class="connection">
+        <div>
+          <h2>Verbindung</h2>
+          <p id="auth-state">Status wird geprüft …</p>
+        </div>
+        <div class="actions compact">
+          <button id="connect" type="button">Verbinden</button>
+          <button id="settings" class="secondary" type="button">Einrichtung</button>
+          <button id="logout" class="ghost" type="button">Abmelden</button>
+        </div>
+      </section>
+
+      <section class="job">
+        <div class="job-heading">
+          <div>
+            <p class="eyebrow">Aktueller Lauf</p>
+            <h2 id="phase">Bereit</h2>
+          </div>
+          <span id="job-id" class="job-id"></span>
+        </div>
+
+        <div class="progress-track" aria-hidden="true">
+          <span id="progress-bar"></span>
+        </div>
+
+        <div class="counts" aria-label="Fortschritt">
+          <div><strong id="count-total">0</strong><span>erfasst</span></div>
+          <div><strong id="count-completed">0</strong><span>geladen</span></div>
+          <div><strong id="count-unavailable">0</strong><span>nicht verfügbar</span></div>
+          <div><strong id="count-failed">0</strong><span>Fehler</span></div>
+          <div><strong id="count-pending">0</strong><span>offen</span></div>
+        </div>
+
+        <div class="actions">
+          <button id="start" type="button">Galerie herunterladen</button>
+          <button id="pause" class="secondary" type="button" disabled>Pausieren</button>
+          <button id="resume" class="secondary" type="button" disabled>Fortsetzen</button>
+          <button id="cancel" class="danger" type="button" disabled>Abbrechen</button>
+        </div>
+      </section>
+
+      <section class="reports">
+        <h2>Abschlussberichte</h2>
+        <p id="report-state">
+          Nach Abschluss werden HTML und CSV im Galerieordner gespeichert.
+        </p>
+      </section>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <p class="footnote">
+        Das Add-on lädt ausschließlich Dateien, die der offizielle
+        DeviantArt-Originalendpunkt für das verbundene Konto bereitstellt.
+      </p>
+    </main>
+    <script src="../src/core.js"></script>
+    <script src="runner.js"></script>
+  </body>
+</html>

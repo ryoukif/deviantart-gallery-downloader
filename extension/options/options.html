@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DeviantArt Gallery Downloader einrichten</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="../icons/icon.svg" width="64" height="64" alt="">
+        <div>
+          <p class="eyebrow">Firefox-Erweiterung</p>
+          <h1>DeviantArt Gallery Downloader</h1>
+          <p>Einmalige Einrichtung der offiziellen OAuth-Verbindung</p>
+        </div>
+      </header>
+
+      <section>
+        <h2>1. Öffentliche DeviantArt-App registrieren</h2>
+        <p>
+          Lege auf der
+          <a href="https://www.deviantart.com/developers/apps" target="_blank"
+            rel="noreferrer">DeviantArt-Entwicklerseite</a>
+          eine <strong>Public</strong>-App an. Es wird kein Client-Secret benötigt.
+        </p>
+        <label for="redirect-uri">Exakte Redirect-URL</label>
+        <input id="redirect-uri" type="text" readonly>
+        <p class="hint">
+          Diese URL muss unverändert in die Redirect-Whitelist der App eingetragen werden.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Client-ID speichern</h2>
+        <form id="client-form">
+          <label for="client-id">Öffentliche Client-ID</label>
+          <input id="client-id" name="client-id" type="text"
+            inputmode="numeric" autocomplete="off" pattern="[0-9]+"
+            placeholder="12345" required>
+          <button type="submit">Client-ID speichern</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>3. Konto verbinden</h2>
+        <p id="auth-state">Status wird geprüft …</p>
+        <div class="actions">
+          <button id="connect" type="button">Mit DeviantArt verbinden</button>
+          <button id="logout" class="secondary" type="button">Abmelden</button>
+        </div>
+      </section>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+
+      <aside>
+        OAuth-Tokens bleiben ausschließlich im lokalen Firefox-Add-on-Speicher.
+        Die Erweiterung enthält keine Telemetrie, Werbung oder extern geladenen Code.
+      </aside>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
